@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zadania PHP - Formularze</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; background: #f0f0f0; padding: 20px; }
+        section { background: white; padding: 15px; margin-bottom: 20px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        h2 { border-bottom: 1px solid #ccc; padding-bottom: 5px; color: #333; }
+        div { margin-bottom: 10px; }
+        label { display: inline-block; width: 150px; }
+    </style>
+</head>
+<body>
+
+    <section>
+        <h2>Zadanie 1: Logowanie</h2>
+        <form action="rozwiazanie.php" method="POST">
+            <input type="hidden" name="zadanie" value="1">
+            <div><label>Login:</label> <input type="text" name="login"></div>
+            <div><label>Hasło:</label> <input type="password" name="haslo"></div>
+            <div><label>Zapamiętaj mnie:</label> <input type="checkbox" name="pamietaj"></div>
+            <button type="submit">Zaloguj</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Zadanie 2: Komentarz</h2>
+        <form action="rozwiazanie.php" method="POST">
+            <input type="hidden" name="zadanie" value="2">
+            <div><label>Pseudonim:</label> <input type="text" name="pseudo"></div>
+            <div><label>Komentarz:</label> <textarea name="koment"></textarea></div>
+            <button type="submit">Dodaj komentarz</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Zadanie 3: Ankieta</h2>
+        <form action="rozwiazanie.php" method="POST">
+            <input type="hidden" name="zadanie" value="3">
+            <p>Skąd o nas wiesz? 
+                <select name="skad">
+                    <option value="Internet">Internet</option>
+                    <option value="TV">Telewizja</option>
+                    <option value="Gazeta">Gazeta</option>
+                </select>
+            </p>
+            <p>Płeć: 
+                <input type="radio" name="plec" value="K"> K 
+                <input type="radio" name="plec" value="M"> M
+            </p>
+            <p>Zgody: 
+                <input type="checkbox" name="zgody[]" value="Regulamin"> Regulamin
+                <input type="checkbox" name="zgody[]" value="Newsletter"> Newsletter
+                <input type="checkbox" name="zgody[]" value="RODO"> RODO
+            </p>
+            <button type="submit">Wyślij ankietę</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Zadanie 4: Kolory</h2>
+        <form action="rozwiazanie.php" method="POST">
+            <input type="hidden" name="zadanie" value="4">
+            <div><label>Tło (HEX):</label> <input type="text" name="tlo" placeholder="ffffff"></div>
+            <div><label>Tekst (HEX):</label> <input type="text" name="tekst" placeholder="ff0000"></div>
+            <button type="submit">Zmień kolory</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Zadanie 5: Koszt paliwa</h2>
+        <form action="rozwiazanie.php" method="POST">
+            <input type="hidden" name="zadanie" value="5">
+            <div><label>Cena paliwa:</label> <input type="text" name="cena"></div>
+            <div><label>Kilometry:</label> <input type="number" name="km"></div>
+            <div><label>Średnie spalanie:</label> <input type="text" name="spalanie"></div>
+            <button type="submit">Oblicz koszt</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Zadanie 6: Pizza</h2>
+        <form action="rozwiazanie.php" method="POST">
+            <input type="hidden" name="zadanie" value="6">
+            <div><label>Odległość (km):</label> <input type="number" name="odleglosc"></div>
+            <div><label>Ciepła pizza?</label> <input type="checkbox" name="ciepla"></div>
+            <button type="submit">Oblicz dostawę</button>
+        </form>
+    </section>
+
+</body>
+</html>
